@@ -12,6 +12,6 @@ filters.forEach(button => button.addEventListener('click', () => {
     card.hidden = category !== 'all' && card.dataset.category !== category;
     if (!card.hidden) count++;
   });
-  document.getElementById('filter-status').textContent = `${count}件のリンクを表示しています。`;
+  document.getElementById('filter-status').textContent = `${count}件のリンクを表示しています`;
 }));
 document.getElementById('year').textContent = new Date().getFullYear();
